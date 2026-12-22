@@ -1,0 +1,29 @@
+,precision,recall,f1-score,support
+Advocate,1.0,1.0,1.0,3.0
+Arts,1.0,1.0,1.0,1.0
+Automation Testing,0.3333333333333333,0.5,0.4,2.0
+Blockchain,1.0,1.0,1.0,1.0
+Business Analyst,1.0,1.0,1.0,1.0
+Civil Engineer,1.0,1.0,1.0,1.0
+Data Science,0.75,1.0,0.8571428571428571,3.0
+Database,1.0,0.6666666666666666,0.8,3.0
+DevOps Engineer,0.0,0.0,0.0,2.0
+DotNet Developer,0.6666666666666666,1.0,0.8,2.0
+ETL Developer,0.5,1.0,0.6666666666666666,1.0
+Electrical Engineering,0.5,1.0,0.6666666666666666,1.0
+HR,1.0,1.0,1.0,3.0
+Hadoop,1.0,1.0,1.0,2.0
+Health and fitness,1.0,1.0,1.0,1.0
+Java Developer,0.75,1.0,0.8571428571428571,3.0
+Mechanical Engineer,1.0,1.0,1.0,1.0
+Network Security Engineer,1.0,1.0,1.0,1.0
+Operations Manager,0.5,1.0,0.6666666666666666,1.0
+PMO,0.0,0.0,0.0,1.0
+Python Developer,1.0,1.0,1.0,2.0
+SAP Developer,1.0,0.5,0.6666666666666666,2.0
+Sales,1.0,1.0,1.0,1.0
+Testing,1.0,0.5,0.6666666666666666,2.0
+Web Designing,0.0,0.0,0.0,1.0
+accuracy,0.8095238095238095,0.8095238095238095,0.8095238095238095,0.8095238095238095
+macro avg,0.76,0.8066666666666665,0.7619047619047618,42.0
+weighted avg,0.7857142857142857,0.8095238095238095,0.7764172335600906,42.0

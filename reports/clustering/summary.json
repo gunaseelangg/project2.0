@@ -1,0 +1,480 @@
+{
+  "jobs": 140965,
+  "selected_k": 24,
+  "scores": [
+    {
+      "k": 4,
+      "inertia": 7109.7724609375,
+      "silhouette": 0.08787892758846283
+    },
+    {
+      "k": 6,
+      "inertia": 6610.09130859375,
+      "silhouette": 0.12509682774543762
+    },
+    {
+      "k": 8,
+      "inertia": 6283.7861328125,
+      "silhouette": 0.12441793829202652
+    },
+    {
+      "k": 10,
+      "inertia": 5673.912109375,
+      "silhouette": 0.18734508752822876
+    },
+    {
+      "k": 12,
+      "inertia": 5338.982421875,
+      "silhouette": 0.20568525791168213
+    },
+    {
+      "k": 16,
+      "inertia": 4786.01806640625,
+      "silhouette": 0.22776232659816742
+    },
+    {
+      "k": 20,
+      "inertia": 4469.1884765625,
+      "silhouette": 0.23363220691680908
+    },
+    {
+      "k": 24,
+      "inertia": 3894.06884765625,
+      "silhouette": 0.2659526467323303
+    }
+  ],
+  "families": [
+    {
+      "cluster": 0,
+      "jobs": 3066,
+      "top_terms": [
+        "service",
+        "customer",
+        "customer service",
+        "representative",
+        "service representative",
+        "representative customer",
+        "agent",
+        "leader",
+        "service manager",
+        "teller",
+        "service leader",
+        "customer care"
+      ]
+    },
+    {
+      "cluster": 1,
+      "jobs": 11859,
+      "top_terms": [
+        "manager",
+        "account manager",
+        "account",
+        "store manager",
+        "store",
+        "general manager",
+        "general",
+        "business",
+        "operations manager",
+        "program manager",
+        "operations",
+        "development manager"
+      ]
+    },
+    {
+      "cluster": 2,
+      "jobs": 6723,
+      "top_terms": [
+        "intern",
+        "architect",
+        "data",
+        "president",
+        "vice",
+        "vice president",
+        "scientist",
+        "medical",
+        "engineering",
+        "data scientist",
+        "technologist",
+        "entry"
+      ]
+    },
+    {
+      "cluster": 3,
+      "jobs": 5861,
+      "top_terms": [
+        "specialist",
+        "sales specialist",
+        "sales",
+        "senior",
+        "accounts",
+        "loan",
+        "receivable specialist",
+        "development specialist",
+        "quality",
+        "receivable",
+        "management specialist",
+        "specialist senior"
+      ]
+    },
+    {
+      "cluster": 4,
+      "jobs": 3333,
+      "top_terms": [
+        "software",
+        "software engineer",
+        "engineer",
+        "engineer software",
+        "senior software",
+        "programming",
+        "senior",
+        "application",
+        "software application",
+        "application programming",
+        "testing",
+        "software development"
+      ]
+    },
+    {
+      "cluster": 5,
+      "jobs": 20298,
+      "top_terms": [
+        "supervisor",
+        "administrator",
+        "executive",
+        "shift",
+        "consultant",
+        "designer",
+        "operator",
+        "account executive",
+        "salesperson",
+        "account",
+        "tech",
+        "officer"
+      ]
+    },
+    {
+      "cluster": 6,
+      "jobs": 5221,
+      "top_terms": [
+        "technician",
+        "maintenance technician",
+        "service technician",
+        "maintenance",
+        "service",
+        "field",
+        "automotive",
+        "care technician",
+        "patient care",
+        "patient",
+        "field service",
+        "behavior"
+      ]
+    },
+    {
+      "cluster": 7,
+      "jobs": 6589,
+      "top_terms": [
+        "developer",
+        "software",
+        "application",
+        "software application",
+        "application programming",
+        "programming",
+        "developer software",
+        "java",
+        "software developer",
+        "net",
+        "android",
+        "web"
+      ]
+    },
+    {
+      "cluster": 8,
+      "jobs": 5472,
+      "top_terms": [
+        "therapist",
+        "licensed",
+        "physical",
+        "physical therapist",
+        "nurse",
+        "licensed practical",
+        "practical nurse",
+        "practical",
+        "lpn",
+        "health",
+        "care",
+        "patient"
+      ]
+    },
+    {
+      "cluster": 9,
+      "jobs": 6819,
+      "top_terms": [
+        "assistant",
+        "manager",
+        "administrative assistant",
+        "administrative",
+        "medical assistant",
+        "assistant store",
+        "executive assistant",
+        "store",
+        "store manager",
+        "medical",
+        "executive",
+        "assistant manager"
+      ]
+    },
+    {
+      "cluster": 10,
+      "jobs": 5923,
+      "top_terms": [
+        "sales",
+        "sales manager",
+        "sales representative",
+        "manager",
+        "representative",
+        "sales executive",
+        "manager sales",
+        "executive",
+        "outside",
+        "outside sales",
+        "regional",
+        "inside sales"
+      ]
+    },
+    {
+      "cluster": 11,
+      "jobs": 5312,
+      "top_terms": [
+        "analyst",
+        "business analyst",
+        "business",
+        "senior",
+        "financial",
+        "financial analyst",
+        "data",
+        "data analyst",
+        "analyst senior",
+        "operations analyst",
+        "operations",
+        "senior analyst"
+      ]
+    },
+    {
+      "cluster": 12,
+      "jobs": 5798,
+      "top_terms": [
+        "director",
+        "advisor",
+        "financial",
+        "financial advisor",
+        "commercial",
+        "services",
+        "operations",
+        "management",
+        "finance",
+        "senior director",
+        "development",
+        "engineering"
+      ]
+    },
+    {
+      "cluster": 13,
+      "jobs": 4622,
+      "top_terms": [
+        "time",
+        "retail",
+        "cashier",
+        "merchandiser",
+        "store",
+        "manager time",
+        "stocker",
+        "assistant",
+        "time retail",
+        "seasonal",
+        "manager",
+        "supervisor"
+      ]
+    },
+    {
+      "cluster": 14,
+      "jobs": 2835,
+      "top_terms": [
+        "project",
+        "project manager",
+        "manager",
+        "manager project",
+        "construction",
+        "senior project",
+        "construction project",
+        "senior",
+        "superintendent",
+        "construction superintendent",
+        "construction estimator",
+        "estimator"
+      ]
+    },
+    {
+      "cluster": 15,
+      "jobs": 5079,
+      "top_terms": [
+        "senior",
+        "engineer",
+        "manager",
+        "senior manager",
+        "engineer senior",
+        "paralegal",
+        "tax",
+        "manager senior",
+        "senior engineer",
+        "auditor",
+        "developer",
+        "consultant"
+      ]
+    },
+    {
+      "cluster": 16,
+      "jobs": 7290,
+      "top_terms": [
+        "engineer",
+        "project engineer",
+        "electrical",
+        "sr",
+        "electrical engineer",
+        "project",
+        "mechanical",
+        "quality engineer",
+        "quality",
+        "data engineer",
+        "manufacturing engineer",
+        "engineer ii"
+      ]
+    },
+    {
+      "cluster": 17,
+      "jobs": 4550,
+      "top_terms": [
+        "support",
+        "driver",
+        "technical",
+        "cdl",
+        "support specialist",
+        "phlebotomist",
+        "delivery",
+        "support engineer",
+        "truck",
+        "truck driver",
+        "writer",
+        "production"
+      ]
+    },
+    {
+      "cluster": 18,
+      "jobs": 4620,
+      "top_terms": [
+        "lead",
+        "team",
+        "member",
+        "team member",
+        "team lead",
+        "cook",
+        "teacher",
+        "lead software",
+        "inspector",
+        "technical",
+        "software",
+        "technical lead"
+      ]
+    },
+    {
+      "cluster": 19,
+      "jobs": 2982,
+      "top_terms": [
+        "coordinator",
+        "project coordinator",
+        "care coordinator",
+        "service coordinator",
+        "program coordinator",
+        "bookkeeper",
+        "engagement",
+        "clinical",
+        "project",
+        "patient",
+        "career",
+        "care"
+      ]
+    },
+    {
+      "cluster": 20,
+      "jobs": 3256,
+      "top_terms": [
+        "marketing",
+        "marketing manager",
+        "content",
+        "manager",
+        "digital marketing",
+        "digital",
+        "content writer",
+        "writer",
+        "executive",
+        "sales marketing",
+        "manager marketing",
+        "marketing specialist"
+      ]
+    },
+    {
+      "cluster": 21,
+      "jobs": 5134,
+      "top_terms": [
+        "nurse",
+        "registered",
+        "registered nurse",
+        "rn",
+        "nurse rn",
+        "travel",
+        "med",
+        "med surg",
+        "surg",
+        "nurse registered",
+        "care",
+        "center"
+      ]
+    },
+    {
+      "cluster": 22,
+      "jobs": 1560,
+      "top_terms": [
+        "accountant",
+        "staff",
+        "senior accountant",
+        "staff accountant",
+        "senior",
+        "accountant accountant",
+        "accountant senior",
+        "accountant staff",
+        "accounts",
+        "accountant accounts",
+        "staff attorney",
+        "festival"
+      ]
+    },
+    {
+      "cluster": 23,
+      "jobs": 6763,
+      "top_terms": [
+        "associate",
+        "sales associate",
+        "sales",
+        "attorney",
+        "retail",
+        "retail sales",
+        "professor",
+        "associate professor",
+        "warehouse associate",
+        "litigation",
+        "associate attorney",
+        "warehouse"
+      ]
+    }
+  ]
+}

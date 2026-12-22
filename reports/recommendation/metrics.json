@@ -1,0 +1,13 @@
+{
+  "k": 5,
+  "queries": 5,
+  "precision_at_5_by_query": {
+    "Data analyst Python SQL Excel dashboards": 1.0,
+    "Frontend developer JavaScript React HTML CSS": 1.0,
+    "Java developer Spring backend programming": 0.8,
+    "Human resources recruitment employee relations": 1.0,
+    "Accounting finance financial reporting ledger": 0.6
+  },
+  "mean_precision_at_5": 0.8799999999999999,
+  "relevance": "Title regex proxy, not human relevance labels"
+}

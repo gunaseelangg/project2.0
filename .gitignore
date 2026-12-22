@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pkl
+*.joblib
+models/job_index/
+data/raw/*
+!data/raw/demo_*.csv
+data/interim/
+data/processed/

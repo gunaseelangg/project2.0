@@ -1,0 +1,1267 @@
+[
+  {
+    "cluster": 0,
+    "jobs": 3066,
+    "label": "Customer service",
+    "terms": [
+      "service",
+      "customer",
+      "customer service"
+    ],
+    "common_skills": [
+      "Customer Service",
+      "Customer service",
+      "Sales",
+      "Retail",
+      "Communication",
+      "Excel"
+    ],
+    "listings": [
+      {
+        "title": "CUSTOMER SERVICE REPRESENTATIVE",
+        "company": "M M Enterprises",
+        "location": "Delhi , Delhi",
+        "skills": [
+          "Customer Service",
+          "Customer service"
+        ]
+      },
+      {
+        "title": "Customer Service Representative, Full or Part Time",
+        "company": "Holiday Stationstores",
+        "location": "Comstock Park, MI",
+        "skills": [
+          "Customer Service",
+          "Customer service"
+        ]
+      },
+      {
+        "title": "Teller",
+        "company": "Arvest Bank",
+        "location": "Harrison, AR",
+        "skills": []
+      },
+      {
+        "title": "Customer Service Specialist",
+        "company": "SOLA Pharmaceuticals",
+        "location": "Baton Rouge, LA",
+        "skills": [
+          "Customer Service",
+          "Customer service"
+        ]
+      },
+      {
+        "title": "Customer Service Rep",
+        "company": "Lincare",
+        "location": "Tupelo, MS",
+        "skills": [
+          "Customer Service",
+          "Customer service"
+        ]
+      }
+    ]
+  },
+  {
+    "cluster": 1,
+    "jobs": 11859,
+    "label": "Management and operations",
+    "terms": [
+      "manager",
+      "account manager",
+      "account"
+    ],
+    "common_skills": [
+      "Sales",
+      "Accounting",
+      "Retail",
+      "Maintenance",
+      "Marketing",
+      "Recruitment"
+    ],
+    "listings": [
+      {
+        "title": "Business Development Manager",
+        "company": "Premium",
+        "location": "Mumbai, Delhi, Bengaluru",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Account Manager",
+        "company": "The HR Practice",
+        "location": "Bengaluru/Bangalore , Bengaluru / Bangalore , Mumbai",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Store Manager",
+        "company": "Silvan Innovation Labs Pvt Ltd",
+        "location": "Bengaluru/Bangalore",
+        "skills": []
+      },
+      {
+        "title": "General Manager",
+        "company": "Zameen Organic Pvt. Ltd",
+        "location": "Hyderabad / Secunderabad",
+        "skills": []
+      },
+      {
+        "title": "Accounting Manager",
+        "company": "Sandstone Medical Solutions",
+        "location": "Las Vegas, NV",
+        "skills": [
+          "Accounting"
+        ]
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "jobs": 6723,
+    "label": "Mixed professional roles",
+    "terms": [
+      "intern",
+      "architect",
+      "data"
+    ],
+    "common_skills": [
+      "Sales",
+      "Java",
+      "Accounting",
+      "Communication",
+      "Machine Learning",
+      "Python"
+    ],
+    "listings": [
+      {
+        "title": "Human Resources Generalist",
+        "company": "JPMorgan Chase",
+        "location": "Bengaluru/Bangalore",
+        "skills": []
+      },
+      {
+        "title": "Data Scientist",
+        "company": "GoCheck - Startup",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Front End Entry Level",
+        "company": "Acme Markets",
+        "location": "Pleasant Valley, NY",
+        "skills": []
+      },
+      {
+        "title": "Human Resources Business Partner",
+        "company": "HR Exec Recruiting Firm",
+        "location": "West Hollywood, CA",
+        "skills": []
+      },
+      {
+        "title": "Medical Coding Transcription - We Will Help You Out - Wtsap 9789004777",
+        "company": "YOGAM BPO",
+        "location": "Ahmedabad , Gurgaon , Anantapur , Guntakal , Kurnool , Nizamabad , Hyderabad / Secunderabad , Vijayawada , Chandigarh",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "jobs": 5861,
+    "label": "Specialist roles",
+    "terms": [
+      "specialist",
+      "sales specialist",
+      "sales"
+    ],
+    "common_skills": [
+      "Sales",
+      "Retail",
+      "Accounting",
+      "Maintenance",
+      "Recruitment",
+      "Communication"
+    ],
+    "listings": [
+      {
+        "title": "Sales Specialist",
+        "company": "NorthWest Navigator Luxury Coaches",
+        "location": "Portland, Oregon Metropolitan Area",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Accounts Payable Specialist",
+        "company": "Soyventis North America LLC",
+        "location": "Morristown, NJ",
+        "skills": []
+      },
+      {
+        "title": "Delivery Specialist",
+        "company": "EMC Data Storage Systems (India) Private Limited.",
+        "location": "Bengaluru/Bangalore",
+        "skills": []
+      },
+      {
+        "title": "Payroll Specialist",
+        "company": "PuzzleHR",
+        "location": "United States",
+        "skills": []
+      },
+      {
+        "title": "Accounts Receivable Specialist",
+        "company": "Harvey Nash",
+        "location": "Kansas City, KS",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 4,
+    "jobs": 3333,
+    "label": "Software engineering",
+    "terms": [
+      "software",
+      "software engineer",
+      "engineer"
+    ],
+    "common_skills": [
+      "Software development",
+      "Java",
+      "Python",
+      "C++",
+      "C#",
+      "SQL"
+    ],
+    "listings": [
+      {
+        "title": "Software Engineer",
+        "company": "Confidential",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Senior Software Engineer",
+        "company": "Altisource Business Solutions Pvt Ltd",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Embedded Software Engineer",
+        "company": "Autometers Alliance Ltd",
+        "location": "Bengaluru/Bangalore",
+        "skills": []
+      },
+      {
+        "title": "Principal Software Engineer",
+        "company": "LSI India Research & Development Pvt Ltd",
+        "location": "Hyderabad / Secunderabad",
+        "skills": []
+      },
+      {
+        "title": "Software Development Engineer",
+        "company": "ANI Technologies Pvt Ltd (Olacabs)",
+        "location": "Bengaluru",
+        "skills": [
+          "Software development"
+        ]
+      }
+    ]
+  },
+  {
+    "cluster": 5,
+    "jobs": 20298,
+    "label": "Supervision and administration",
+    "terms": [
+      "supervisor",
+      "administrator",
+      "executive"
+    ],
+    "common_skills": [
+      "Maintenance",
+      "Sales",
+      "Retail",
+      "Accounting",
+      "Recruitment",
+      "SQL"
+    ],
+    "listings": [
+      {
+        "title": "Salesperson",
+        "company": "ABME",
+        "location": "United States",
+        "skills": []
+      },
+      {
+        "title": "Account Executive",
+        "company": "Mail2 Meal",
+        "location": "Bengaluru/Bangalore",
+        "skills": []
+      },
+      {
+        "title": "Receptionist",
+        "company": "Abgin Law, PC",
+        "location": "Beverly Hills, CA",
+        "skills": []
+      },
+      {
+        "title": "Controller",
+        "company": "LAYFIELD BARRETT KPO SERVICES PRIVATE LIMITED",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Business Development Executive",
+        "company": "Confidential",
+        "location": "Hyderabad, Ahmedabad, Bengaluru, Chennai",
+        "skills": [
+          "Sales"
+        ]
+      }
+    ]
+  },
+  {
+    "cluster": 6,
+    "jobs": 5221,
+    "label": "Maintenance and service technicians",
+    "terms": [
+      "technician",
+      "maintenance technician",
+      "service technician"
+    ],
+    "common_skills": [
+      "Maintenance",
+      "Patient care",
+      "Sales",
+      "Therapy",
+      "Nursing",
+      "Accounting"
+    ],
+    "listings": [
+      {
+        "title": "Maintenance Technician",
+        "company": "Frontline HR Services",
+        "location": "Bengaluru/Bangalore",
+        "skills": [
+          "Maintenance"
+        ]
+      },
+      {
+        "title": "Patient Care Technician",
+        "company": "NYC Health + Hospitals",
+        "location": "New York, New York, United States",
+        "skills": [
+          "Patient care"
+        ]
+      },
+      {
+        "title": "Service Technician",
+        "company": "Faithfully Yours Management Consultants",
+        "location": "Hyderabad / Secunderabad",
+        "skills": []
+      },
+      {
+        "title": "Field Service Technician",
+        "company": "Volvo Construction Equipment",
+        "location": "Fresno, CA",
+        "skills": []
+      },
+      {
+        "title": "Automotive Technician",
+        "company": "Bmocbiz Inc. a Midas franchisee",
+        "location": "Indianapolis, IN",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 7,
+    "jobs": 6589,
+    "label": "Software development",
+    "terms": [
+      "developer",
+      "software",
+      "application"
+    ],
+    "common_skills": [
+      "Java",
+      "Python",
+      "SQL",
+      "JavaScript",
+      "C#",
+      "HTML"
+    ],
+    "listings": [
+      {
+        "title": "Java Developer",
+        "company": "Technosoft Global Services Pvt Ltd",
+        "location": "Bengaluru",
+        "skills": [
+          "Java"
+        ]
+      },
+      {
+        "title": "Android Developer",
+        "company": "InstaCar Technologies Pvt. Ltd.",
+        "location": "Bengaluru, Mumbai, Indore",
+        "skills": []
+      },
+      {
+        "title": "Software Developer",
+        "company": "Varite India Pvt. Ltd. hiring for TOP MNCs",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "PHP Developer",
+        "company": "Kinesis Management Consultant Pvt. Ltd",
+        "location": "Delhi NCR, Mumbai, Bengaluru, Kochi, Greater Noida, Gurgaon, Hyderabad, Kozhikode, Lucknow",
+        "skills": []
+      },
+      {
+        "title": "IOS Developer",
+        "company": "InstaCar Technologies Pvt. Ltd.",
+        "location": "Bengaluru, Mumbai, Indore",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 8,
+    "jobs": 5472,
+    "label": "Therapy and rehabilitation",
+    "terms": [
+      "therapist",
+      "licensed",
+      "physical"
+    ],
+    "common_skills": [
+      "Nursing",
+      "Patient care",
+      "Therapy",
+      "Communication",
+      "Recruitment",
+      "Accounting"
+    ],
+    "listings": [
+      {
+        "title": "Physical Therapist",
+        "company": "SilverSpace Technologies Inc",
+        "location": "Lewiston, ID",
+        "skills": []
+      },
+      {
+        "title": "Licensed Therapist for Online Counseling",
+        "company": "BetterHelp",
+        "location": "Fayetteville, AR",
+        "skills": []
+      },
+      {
+        "title": "Licensed Practical Nurse",
+        "company": "Pride Health",
+        "location": "Charlotte, NC",
+        "skills": []
+      },
+      {
+        "title": "Speech Language Pathologist",
+        "company": "",
+        "location": "Florida, United States",
+        "skills": []
+      },
+      {
+        "title": "Licensed Practical Nurse (LPN)",
+        "company": "Ciena Healthcare",
+        "location": "Lowell, MI",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "jobs": 6819,
+    "label": "Assistant roles",
+    "terms": [
+      "assistant",
+      "manager",
+      "administrative assistant"
+    ],
+    "common_skills": [
+      "Nursing",
+      "Sales",
+      "Therapy",
+      "Retail",
+      "Accounting",
+      "Maintenance"
+    ],
+    "listings": [
+      {
+        "title": "Assistant Store Manager",
+        "company": "Sigaram Supermarket",
+        "location": "Chennai",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Administrative Assistant",
+        "company": "Bloody Good Book",
+        "location": "Mumbai",
+        "skills": []
+      },
+      {
+        "title": "Executive Assistant",
+        "company": "Quess Corp Ltd.",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Assistant Manager",
+        "company": "KPMG",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Medical Assistant",
+        "company": "Burnett Plastic Surgery",
+        "location": "Westfield, NJ",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 10,
+    "jobs": 5923,
+    "label": "Sales",
+    "terms": [
+      "sales",
+      "sales manager",
+      "sales representative"
+    ],
+    "common_skills": [
+      "Sales",
+      "Retail",
+      "Marketing",
+      "Communication",
+      "Recruitment",
+      "Therapy"
+    ],
+    "listings": [
+      {
+        "title": "Sales Manager",
+        "company": "Aspire ERP Systems",
+        "location": "Bengaluru, Mangalore, Panjim",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Sales Executive",
+        "company": "InstaCar Technologies Pvt. Ltd.",
+        "location": "Indore, Bengaluru, Mumbai",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Outside Sales Representative",
+        "company": "Taurus Hard Soft Solutions Pvt. Ltd.",
+        "location": "Bengaluru/Bangalore",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "SALES REPRESENTATIVE",
+        "company": "TEACHERNI",
+        "location": "Bengaluru/Bangalore",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Inside Sales Representative",
+        "company": "Bolas Intelli Solutions Pvt.Ltd",
+        "location": "Bengaluru/Bangalore , Mangalore",
+        "skills": [
+          "Sales"
+        ]
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "jobs": 5312,
+    "label": "Business analysis",
+    "terms": [
+      "analyst",
+      "business analyst",
+      "business"
+    ],
+    "common_skills": [
+      "Sales",
+      "Accounting",
+      "Marketing",
+      "Retail",
+      "Financial Reporting",
+      "Financial reporting"
+    ],
+    "listings": [
+      {
+        "title": "Business Analyst",
+        "company": "InstaCar Technologies Pvt. Ltd.",
+        "location": "Bengaluru, Indore, Mumbai",
+        "skills": []
+      },
+      {
+        "title": "Data Analyst",
+        "company": "Quest Consulting Services hiring for A Leading IT Company",
+        "location": "Chennai",
+        "skills": []
+      },
+      {
+        "title": "Financial Analyst",
+        "company": "Take Wings hiring for http://takewing.co.in",
+        "location": "Bengaluru, Chennai, Hyderabad",
+        "skills": []
+      },
+      {
+        "title": "Board Certified Behavior Analyst (BCBA)",
+        "company": "The Job Network",
+        "location": "Duarte, CA",
+        "skills": []
+      },
+      {
+        "title": "Senior Financial Analyst",
+        "company": "Novartis Healthcare Pvt. Ltd.",
+        "location": "Hyderabad / Secunderabad",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 12,
+    "jobs": 5798,
+    "label": "Finance and advisory leadership",
+    "terms": [
+      "director",
+      "advisor",
+      "financial"
+    ],
+    "common_skills": [
+      "Sales",
+      "Accounting",
+      "Nursing",
+      "Marketing",
+      "Project Management",
+      "Project management"
+    ],
+    "listings": [
+      {
+        "title": "Financial Advisor",
+        "company": "Shah Financial",
+        "location": "Red Bank, NJ",
+        "skills": []
+      },
+      {
+        "title": "US Experienced Financial Advisor",
+        "company": "Edward Jones",
+        "location": "Sacramento, CA",
+        "skills": []
+      },
+      {
+        "title": "Chief Financial Officer",
+        "company": "Confidential",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Sales Director",
+        "company": "APPIER",
+        "location": "Mumbai",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Financial Controller",
+        "company": "Premium-Jobs hiring for Internet/startup",
+        "location": "Bengaluru",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 13,
+    "jobs": 4622,
+    "label": "Retail and cashier roles",
+    "terms": [
+      "time",
+      "retail",
+      "cashier"
+    ],
+    "common_skills": [
+      "Retail",
+      "Sales",
+      "Nursing",
+      "Patient care",
+      "Accounting",
+      "Maintenance"
+    ],
+    "listings": [
+      {
+        "title": "Package Handler - Part Time (Warehouse like)",
+        "company": "FedEx Ground",
+        "location": "Boise, ID",
+        "skills": []
+      },
+      {
+        "title": "Store Assistant, Full Time",
+        "company": "Circle K",
+        "location": "Lillington, NC",
+        "skills": []
+      },
+      {
+        "title": "Supervisor/Manager Part-Time",
+        "company": "Claire's",
+        "location": "Richmond, IN",
+        "skills": []
+      },
+      {
+        "title": "MERCHANDISER",
+        "company": "HITECH PLACEMENTS",
+        "location": "Bengaluru/Bangalore",
+        "skills": []
+      },
+      {
+        "title": "Cashier",
+        "company": "City of West Hollywood",
+        "location": "West Hollywood, CA",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 14,
+    "jobs": 2835,
+    "label": "Project management",
+    "terms": [
+      "project",
+      "project manager",
+      "manager"
+    ],
+    "common_skills": [
+      "Project Management",
+      "Project management",
+      "Marketing",
+      "Sales",
+      "Accounting",
+      "Java"
+    ],
+    "listings": [
+      {
+        "title": "Project Manager",
+        "company": "Confidential",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Senior Project Manager",
+        "company": "Fidelity Investments",
+        "location": "Bengaluru/Bangalore",
+        "skills": []
+      },
+      {
+        "title": "Construction Project Manager",
+        "company": "W.C. Construction Company, LLC",
+        "location": "Raleigh-Durham-Chapel Hill Area",
+        "skills": []
+      },
+      {
+        "title": "Construction Superintendent",
+        "company": "Syblon Reid",
+        "location": "Lewiston, ID",
+        "skills": []
+      },
+      {
+        "title": "Test Development Project Manager",
+        "company": "Pearson",
+        "location": "Montpelier, VT",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 15,
+    "jobs": 5079,
+    "label": "Senior professional roles",
+    "terms": [
+      "senior",
+      "engineer",
+      "manager"
+    ],
+    "common_skills": [
+      "Sales",
+      "Accounting",
+      "Machine Learning",
+      "Marketing",
+      "Maintenance",
+      "SQL"
+    ],
+    "listings": [
+      {
+        "title": "Paralegal",
+        "company": "Communities Rise",
+        "location": "Seattle metropolitan area, WA",
+        "skills": []
+      },
+      {
+        "title": "Senior Data Engineer",
+        "company": "enableIT",
+        "location": "Houston, TX",
+        "skills": []
+      },
+      {
+        "title": "Senior Mechanical Engineer",
+        "company": "Dexterity, Inc.",
+        "location": "Redwood City, CA",
+        "skills": []
+      },
+      {
+        "title": "Buyer",
+        "company": "Highly Marelli USA, Inc.",
+        "location": "Shelbyville, TN",
+        "skills": []
+      },
+      {
+        "title": "Senior Electrical Engineer",
+        "company": "Merrick & Company",
+        "location": "Ellicott City, MD",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 16,
+    "jobs": 7290,
+    "label": "Engineering",
+    "terms": [
+      "engineer",
+      "project engineer",
+      "electrical"
+    ],
+    "common_skills": [
+      "Sales",
+      "Machine Learning",
+      "Maintenance",
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "listings": [
+      {
+        "title": "Electrical Engineer",
+        "company": "Sandeep Enterprises",
+        "location": "Bengaluru/Bangalore , Mumbai , Chennai , Pune , Hyderabad / Secunderabad , Ahmedabad",
+        "skills": []
+      },
+      {
+        "title": "Project Engineer",
+        "company": "Brick Force Consulting Services PVT LTD",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Mechanical Engineer",
+        "company": "Take Wings hiring for http://takewing.co.in",
+        "location": "Bengaluru, Chennai, Hyderabad",
+        "skills": []
+      },
+      {
+        "title": "Manufacturing Engineer",
+        "company": "SKF Group",
+        "location": "Dexter, MI",
+        "skills": []
+      },
+      {
+        "title": "Quality Engineer",
+        "company": "Winshuttle Software (India) Pvt. Ltd.",
+        "location": "Hyderabad / Secunderabad",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 17,
+    "jobs": 4550,
+    "label": "Support and field roles",
+    "terms": [
+      "support",
+      "driver",
+      "technical"
+    ],
+    "common_skills": [
+      "Sales",
+      "Retail",
+      "Java",
+      "Communication",
+      "SQL",
+      "Accounting"
+    ],
+    "listings": [
+      {
+        "title": "Phlebotomist",
+        "company": "Pride Health",
+        "location": "Bedford, NH",
+        "skills": []
+      },
+      {
+        "title": "Store Driver",
+        "company": "Advance Auto Parts",
+        "location": "Bridgeton, MO",
+        "skills": []
+      },
+      {
+        "title": "Delivery Driver",
+        "company": "Papa Johns",
+        "location": "Greater Jefferson City Area",
+        "skills": []
+      },
+      {
+        "title": "Retail Sales and Store Support",
+        "company": "Safeway",
+        "location": "Davenport, WA",
+        "skills": [
+          "Retail",
+          "Sales"
+        ]
+      },
+      {
+        "title": "Technical Writer",
+        "company": "IT LABS",
+        "location": "Hyderabad / Secunderabad",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 18,
+    "jobs": 4620,
+    "label": "Team leadership",
+    "terms": [
+      "lead",
+      "team",
+      "member"
+    ],
+    "common_skills": [
+      "Sales",
+      "Java",
+      "Retail",
+      "Maintenance",
+      "Marketing",
+      "Accounting"
+    ],
+    "listings": [
+      {
+        "title": "TEAM MEMBER",
+        "company": "Concorde Cuppa Beverages Pvt. Ltd",
+        "location": "Bengaluru/Bangalore , Bengaluru / Bangalore , Delhi , Hyderabad/Secunderabad , Kolkata , Pune",
+        "skills": []
+      },
+      {
+        "title": "Cook",
+        "company": "Casa Capri Recovery",
+        "location": "Costa Mesa, CA",
+        "skills": []
+      },
+      {
+        "title": "Technical Lead",
+        "company": "GE IIPL - Training Division (GE HEalthcare)",
+        "location": "Bengaluru",
+        "skills": []
+      },
+      {
+        "title": "Deli Production Team Member",
+        "company": "Pilot Flying J",
+        "location": "Warrenton, MO",
+        "skills": []
+      },
+      {
+        "title": "Team Leader",
+        "company": "HANSUM INDIA ELECTRONICS PVT.LTD.",
+        "location": "Bengaluru",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 19,
+    "jobs": 2982,
+    "label": "Coordination roles",
+    "terms": [
+      "coordinator",
+      "project coordinator",
+      "care coordinator"
+    ],
+    "common_skills": [
+      "Marketing",
+      "Sales",
+      "Recruitment",
+      "Patient care",
+      "Maintenance",
+      "Accounting"
+    ],
+    "listings": [
+      {
+        "title": "Marketing Coordinator",
+        "company": "Corcoran Sawyer Smith",
+        "location": "Princeton, NJ",
+        "skills": [
+          "Marketing"
+        ]
+      },
+      {
+        "title": "Bookkeeper",
+        "company": "Brava! for Women in the Arts",
+        "location": "California, United States",
+        "skills": []
+      },
+      {
+        "title": "Project Coordinator",
+        "company": "Antares Systems Pvt Ltd",
+        "location": "Bengaluru/Bangalore , Bengaluru / Bangalore",
+        "skills": []
+      },
+      {
+        "title": "Human Resources Coordinator",
+        "company": "Team San Jose",
+        "location": "San Jose, CA",
+        "skills": []
+      },
+      {
+        "title": "Administrative Coordinator",
+        "company": "CLEVELAND KIDS BOOK BANK",
+        "location": "Cleveland, OH",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 20,
+    "jobs": 3256,
+    "label": "Marketing",
+    "terms": [
+      "marketing",
+      "marketing manager",
+      "content"
+    ],
+    "common_skills": [
+      "Marketing",
+      "Sales",
+      "Communication",
+      "Retail",
+      "Recruitment",
+      "Excel"
+    ],
+    "listings": [
+      {
+        "title": "Marketing Manager",
+        "company": "Radar Technosoft (I) Pvt. Ltd hiring for Precellent Convergence India Private Limited",
+        "location": "Bengaluru",
+        "skills": [
+          "Marketing"
+        ]
+      },
+      {
+        "title": "Content Writer",
+        "company": "AqibsoftechIndia",
+        "location": "Hyderabad / Secunderabad",
+        "skills": []
+      },
+      {
+        "title": "Marketing Executive",
+        "company": "InstaCar Technologies Pvt. Ltd.",
+        "location": "Indore, Mumbai, Bengaluru",
+        "skills": [
+          "Marketing",
+          "Sales"
+        ]
+      },
+      {
+        "title": "Marketing Specialist",
+        "company": "Unicita Consulting Pvt. Ltd.",
+        "location": "Bengaluru/Bangalore , Bengaluru / Bangalore",
+        "skills": [
+          "Marketing"
+        ]
+      },
+      {
+        "title": "Marketing Assistant",
+        "company": "Benito Consultants",
+        "location": "Chennai, Mumbai",
+        "skills": [
+          "Marketing"
+        ]
+      }
+    ]
+  },
+  {
+    "cluster": 21,
+    "jobs": 5134,
+    "label": "Nursing",
+    "terms": [
+      "nurse",
+      "registered",
+      "registered nurse"
+    ],
+    "common_skills": [
+      "Nursing",
+      "Therapy",
+      "Recruitment",
+      "Patient care",
+      "Clinical care",
+      "Maintenance"
+    ],
+    "listings": [
+      {
+        "title": "Registered Nurse",
+        "company": "Atrium Centers",
+        "location": "Grayling, MI",
+        "skills": []
+      },
+      {
+        "title": "Registered Nurse - RN - LTAC",
+        "company": "CareerStaff Unlimited",
+        "location": "Camp Hill, PA",
+        "skills": []
+      },
+      {
+        "title": "Nurse Practitioner",
+        "company": "Arms Acres",
+        "location": "Carmel, NY",
+        "skills": []
+      },
+      {
+        "title": "Registered Nurse (RN)",
+        "company": "Santa Fe Recovery Center",
+        "location": "Gallup, NM",
+        "skills": []
+      },
+      {
+        "title": "HOSPICE REGISTERED NURSE",
+        "company": "Liberty Healthcare and Rehabilitation Services",
+        "location": "Wadesboro, NC",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 22,
+    "jobs": 1560,
+    "label": "Accounting",
+    "terms": [
+      "accountant",
+      "staff",
+      "senior accountant"
+    ],
+    "common_skills": [
+      "Accounting",
+      "Financial Reporting",
+      "Financial reporting",
+      "Sales",
+      "Communication",
+      "Excel"
+    ],
+    "listings": [
+      {
+        "title": "Senior Accountant",
+        "company": "5 Elements Entertainment Pvt Ltd",
+        "location": "Chennai",
+        "skills": []
+      },
+      {
+        "title": "Staff Accountant",
+        "company": "Grow West MD, LLC",
+        "location": "Cumberland, MD",
+        "skills": []
+      },
+      {
+        "title": "Accountant",
+        "company": "Preeminent Technology",
+        "location": "Hyderabad / Secunderabad",
+        "skills": []
+      },
+      {
+        "title": "Project Accountant",
+        "company": "BOWA Construction",
+        "location": "Greater Chicago Area",
+        "skills": []
+      },
+      {
+        "title": "Cost Accountant",
+        "company": "Pentagon Global Solutions Limited",
+        "location": "Bengaluru/Bangalore , Chennai , Hyderabad / Secunderabad",
+        "skills": []
+      }
+    ]
+  },
+  {
+    "cluster": 23,
+    "jobs": 6763,
+    "label": "Associate roles",
+    "terms": [
+      "associate",
+      "sales associate",
+      "sales"
+    ],
+    "common_skills": [
+      "Sales",
+      "Retail",
+      "Marketing",
+      "Accounting",
+      "Patient care",
+      "Project Management"
+    ],
+    "listings": [
+      {
+        "title": "Retail Sales Associate",
+        "company": "Staples Stores",
+        "location": "Orlando, FL",
+        "skills": [
+          "Retail",
+          "Sales"
+        ]
+      },
+      {
+        "title": "SALES ASSOCIATE",
+        "company": "Instavans Logistics Private Ltd.",
+        "location": "Hyderabad / Secunderabad",
+        "skills": [
+          "Sales"
+        ]
+      },
+      {
+        "title": "Associate Attorney",
+        "company": "Jung & Vassar PC Attorneys At Law A Law Corp",
+        "location": "Kailua-Kona, HI",
+        "skills": []
+      },
+      {
+        "title": "Warehouse Associate",
+        "company": "RAW Equipment Building Materials Corp",
+        "location": "Queens, NY",
+        "skills": []
+      },
+      {
+        "title": "Seasonal Sales Associate",
+        "company": "Jos. A. Bank Clothiers",
+        "location": "West Hartford, CT",
+        "skills": [
+          "Sales"
+        ]
+      }
+    ]
+  }
+]

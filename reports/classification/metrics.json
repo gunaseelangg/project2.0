@@ -1,0 +1,11 @@
+{
+  "train_rows": 124,
+  "test_rows": 42,
+  "categories": 25,
+  "accuracy": 0.8095238095238095,
+  "macro_precision": 0.76,
+  "macro_recall": 0.8066666666666665,
+  "macro_f1": 0.7619047619047618,
+  "weighted_f1": 0.7764172335600906,
+  "roc_auc_ovr_macro": 0.9900719199499687
+}

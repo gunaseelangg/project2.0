@@ -1,0 +1,26 @@
+query,rank,title,similarity,proxy_relevant
+Data analyst Python SQL Excel dashboards,1,Lead Data Analyst,0.546261191368103,True
+Data analyst Python SQL Excel dashboards,2,Data Analyst,0.449272096157074,True
+Data analyst Python SQL Excel dashboards,3,Senior Data Analyst,0.43457719683647156,True
+Data analyst Python SQL Excel dashboards,4,Data Analyst,0.3410899341106415,True
+Data analyst Python SQL Excel dashboards,5,Data Analyst,0.3335013687610626,True
+Frontend developer JavaScript React HTML CSS,1,Senior Frontend Developer,0.5539027452468872,True
+Frontend developer JavaScript React HTML CSS,2,Frontend Developer,0.5365901589393616,True
+Frontend developer JavaScript React HTML CSS,3,Frontend Developer,0.5315467715263367,True
+Frontend developer JavaScript React HTML CSS,4,Expert React Frontend Developer,0.48284876346588135,True
+Frontend developer JavaScript React HTML CSS,5,Frontend Developer React,0.4692286252975464,True
+Java developer Spring backend programming,1,Senior Java Backend Developer,0.5280869007110596,True
+Java developer Spring backend programming,2,Core Java Developer,0.5132326483726501,True
+Java developer Spring backend programming,3,Lead Java Full Stack Developer,0.45604178309440613,False
+Java developer Spring backend programming,4,Java Backend Developer,0.44619524478912354,True
+Java developer Spring backend programming,5,backend Java developer,0.4200992286205292,True
+Human resources recruitment employee relations,1,Human Resources Generalist,0.38215044140815735,True
+Human resources recruitment employee relations,2,Human Resources Specialist,0.34875255823135376,True
+Human resources recruitment employee relations,3,Human Resources Generalist,0.34854885935783386,True
+Human resources recruitment employee relations,4,Human Resources Generalist,0.3449935019016266,True
+Human resources recruitment employee relations,5,Human Resources Generalist,0.34484660625457764,True
+Accounting finance financial reporting ledger,1,Accounting Manager,0.4157972037792206,True
+Accounting finance financial reporting ledger,2,Staff Accountant,0.378587543964386,True
+Accounting finance financial reporting ledger,3,Senior Accountant,0.37008440494537354,True
+Accounting finance financial reporting ledger,4,Immediate Opening for General Ledger Contact Anupriya @ 9840043380 .,0.3613928258419037,False
+Accounting finance financial reporting ledger,5,An Excellent Opening with Leading MNC Client,0.361171692609787,False
